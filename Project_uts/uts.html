@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Kartu Produk - Farhan</title>
+</head>
+<body>
+    <header>
+        <h1>Kartu Produk</h1>
+    </header>
+
+    <main>
+        <form id="product-form">
+            <fieldset>
+                <legend>Informasi Produk</legend>
+
+                <p>
+                    <label for="product-name">Nama Produk:</label><br>
+                    <input type="text" id="product-name" name="product_name"  placeholder="Contoh: Kopi Susu Gula Aren">
+                </p>
+
+                <p>
+                    <label for="product-price">Harga (Rp):</label><br>
+                    <input type="text" id="product-price" name="product_price" placeholder="Contoh: 5000" min="0" required>
+                </p>
+
+                <p>
+                    <label for="product-description">Deskripsi Produk:</label><br>
+                    <textarea id="product-description" name="product_description" rows="3" placeholder="Menulis deskripsi lengkap..."></textarea>
+                </p>
+
+                <p>
+                    <label for="product-image">Unggah Gambar Produk:</label><br>
+                    <input type="file" id="product-image" name="product_image" accept="image/*">
+                </p>
+            </fieldset>
+        </form>
+
+        <article id="preview-product">
+            <figure>
+                <picture>
+                    <img id="preview-image" src="kopi.jpeg" alt="Gambar produk" width="650">
+                </picture>
+            </figure>
+
+            <section>
+                <h2 id="preview-name">Nama Produk Akan Muncul Di Sini</h2>
+                <p id="preview-price">Rp </p>
+                <p id="preview-description">Deskripsi produk Anda akan muncul di sini...</p>
+            </section>
+
+            <details>
+                <summary>Tampilkan Menu</summary>
+                <ul>
+                    <li>Kopi Susu Gula Aren</li>
+                </ul>
+            </details>
+        </article>
+    </main>
+
+    <footer>
+        <p>© 2025 Farhan Ridwan Badhawi</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

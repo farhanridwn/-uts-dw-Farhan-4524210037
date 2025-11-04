@@ -1,0 +1,175 @@
+/* --- GLOBAL RESET & FONDASI --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 40px;
+  font-family: "Sageo UI", sans-serif;
+  line-height: 1.6rem;
+  background-color: #aeaaaa;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+  line-height: 1.25;
+  font-size: clamp(2rem, 1rem + 5vw, .5rem);
+  text-emphasis: center;
+}
+
+h1 {
+    color: #000000;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr ;
+}
+
+/* --- MEDIA QUERIES UNTUK RESPONSIVENESS --- */
+@media (max-width: 768px){
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ========== Form produk ========== */
+#product-form{
+    background-color: #f3f2f2;
+    padding: 20px;
+    border-radius: 15px;
+    border-color: #f3f2f2;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+#product-form h2 {
+    margin-bottom: 16px;
+    text-align: center;
+    color: #000000;
+}
+
+#product-form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #212020;
+    border-radius: 8px;
+}
+
+form botton {
+    margin-top: 15px;
+    background-color:#4CAF50; 
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+}
+
+#product-form button:hover {
+  background-color: #45a049;
+}
+
+fieldset {
+  border: 1px solid #111010;
+  border-radius: 4px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 0.5rem;
+}
+
+/* ========== Preview produk ========== */
+#priview{
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+#product-preview img {
+  border-radius: 10px;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+figure {
+  text-align: center;
+  margin: 20px auto;
+}
+
+figcaption {
+  color: #1e1d1d;
+  font-style: italic;
+  margin-top: 16px;
+}
+
+#product-preview h2 {
+  color: #222;
+  margin-top: 15px;
+}
+
+#product-preview p {
+  margin-top: 5px;
+  color: #666;
+}
+
+details{
+  background-color: #ffffffd4;
+  border: 6px solid #646464;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-top: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #757474;
+  color: white;
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  user-select: none;
+  position: relative;
+  list-style: none;
+}
+
+summary::after {
+  content: "▼";
+  position: absolute;
+  right: 1rem;
+  transition: transform 0.3s ease;
+}
+details[open] summary::after {
+  transform: rotate(-180deg);
+}
+
+#product-description {
+    font-family: 'Sageo UI', sans-serif;
+    font-size: 16px; /* sesuaikan ukurannya */
+    color: #333;
+    line-height: 1.5;
+}
